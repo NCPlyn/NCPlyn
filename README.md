@@ -6,6 +6,7 @@
   <!--START_SECTION-->
   - [FORD SCP Protocol](https://github.com/NCPlyn/Ford_SCP_J1850PWM)
   - [ESP32 display driver + tools](https://github.com/NCPlyn/ProtogenHelmet-ESP32/tree/ProtoESP)
+  - [BMW E36 radio retrofitted with ESP32 controlling the LCD](https://github.com/NCPlyn/BMW-Reverse-RDS-Bluetooth)
   <!--END_SECTION-->
 </details>
 <details>
@@ -13,7 +14,7 @@
   
   <!--START_SECTION-->
   - [RGB Matrix](https://github.com/NCPlyn/ProtogenHelmet-ESP32/tree/ProtoESP/RGBMatrix)
-  - Upcoming Oil Temperature/Pressure gauge
+  - [Oil Temperature/Pressure gauge with GPS and gyro](https://github.com/NCPlyn/AIOGauge)
   <!--END_SECTION-->
 </details>
 <details>
